@@ -72,5 +72,35 @@
     function toggleGoTop(){goTop.classList.toggle('visible',window.scrollY>320)}
     window.addEventListener('scroll',toggleGoTop,{passive:true});toggleGoTop();goTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
   </script>
+<script>
+(() => {
+  const links = [...document.querySelectorAll('a[href^="#day-"]')];
+  const days = [...document.querySelectorAll('section[id^="day-"]')];
+  if (!links.length || !days.length) return;
+  const style = document.createElement('style');
+  style.textContent = '.quick a.active,.day-nav a.active{color:#fff!important;background:#75628f!important;border-color:#75628f!important;box-shadow:0 4px 12px rgba(117,98,143,.22)}';
+  document.head.appendChild(style);
+  let activeId = '';
+  const markActive = id => {
+    if (!id || activeId === id) return;
+    activeId = id;
+    links.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + id));
+  };
+  const updateActive = () => {
+    const marker = window.scrollY + Math.min(190, window.innerHeight * .28);
+    let current = days.find(day => !day.hidden) || days[0];
+    days.forEach(day => {
+      if (!day.hidden && day.offsetTop <= marker) current = day;
+    });
+    if (current) markActive(current.id);
+  };
+  links.forEach(link => link.addEventListener('click', () => markActive(link.getAttribute('href').slice(1))));
+  document.querySelectorAll('input[type="search"]').forEach(input => input.addEventListener('input', () => requestAnimationFrame(updateActive)));
+  window.addEventListener('scroll', updateActive, {passive:true});
+  window.addEventListener('resize', updateActive);
+  window.addEventListener('hashchange', () => requestAnimationFrame(updateActive));
+  requestAnimationFrame(updateActive);
+})();
+</script>
 </body>
 </html>

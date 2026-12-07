@@ -1,0 +1,390 @@
+{
+  "checkedOn": "2026-12-07",
+  "restaurants": [
+    {
+      "name": "Kumagera",
+      "day": 2,
+      "notes": [],
+      "googleRating": "4.1",
+      "map": "https://maps.app.goo.gl/7KMpNBfinNtxiXWH7",
+      "tabelogRating": "3.54",
+      "tabelog": "https://tabelog.com/hokkaido/A0104/A010403/1000298/",
+      "description": "ร้านอาหารพื้นเมืองฟุราโน่ที่ขึ้นชื่อเรื่องข้าวหน้าวากิวโรสต์บีฟ เนื้อสไลซ์บางเรียงเต็มชาม เสิร์ฟคู่กับวาซาบิ นอกจากนี้ยังมีสุกี้ยากี้วากิว หม้อไฟซันโซคุนาเบะซุปมิโซะ และชีสโทฟุให้เลือกชิม",
+      "id": "kumagera",
+      "meal": "เย็น",
+      "time": "18:00",
+      "menu": "สุกี้ยากี้วากิว · หม้อไฟซันโซคุนาเบะ · ชีสโทฟุ",
+      "hours": "11:30–22:00 · รับออร์เดอร์สุดท้าย 21:00 · หยุดวันพุธ",
+      "source": "https://kumagera.favy.jp/",
+      "date": "2026-12-21",
+      "ratingNote": "คะแนนตามเอกสาร",
+      "photos": [
+        {
+          "src": "images/kumagera-1-adbbb05d.webp",
+          "width": 770,
+          "height": 1028,
+          "alt": "Kumagera · ภาพอาหารจากเอกสาร"
+        },
+        {
+          "src": "images/kumagera-2-f5a03a6e.webp",
+          "width": 1024,
+          "height": 768,
+          "alt": "Kumagera · ภาพร้านจากเอกสาร"
+        }
+      ],
+      "tripStop": "2-5",
+      "tripAnchor": "restaurant-kumagera"
+    },
+    {
+      "name": "Furanoya",
+      "day": 3,
+      "notes": [],
+      "googleRating": "4.3",
+      "map": "https://maps.app.goo.gl/ajpGNtWbCj9SNjq97",
+      "tabelogRating": "3.58",
+      "tabelog": "https://tabelog.com/hokkaido/A0104/A010403/1016743/",
+      "description": "ร้านซุปแกงกะหรี่ที่เน้นวัตถุดิบจากฟุราโน่และฮอกไกโด เมนูเด่นคือซุปแกงกะหรี่ไก่ติดกระดูกตุ๋นจนนุ่ม เสิร์ฟพร้อมผักฮอกไกโดหลากชนิด",
+      "id": "furanoya",
+      "meal": "เย็น",
+      "time": "18:00",
+      "menu": "ซุปแกงกะหรี่ไก่และผักฮอกไกโด",
+      "hours": "11:30–20:00",
+      "source": "https://tabelog.com/hokkaido/A0104/A010403/1016743/",
+      "date": "2026-12-22",
+      "ratingNote": "คะแนนตามเอกสาร",
+      "photos": [
+        {
+          "src": "images/furanoya-1-3000ae4a.webp",
+          "width": 942,
+          "height": 1024,
+          "alt": "Furanoya · ภาพอาหารจากเอกสาร"
+        },
+        {
+          "src": "images/furanoya-2-e3b9b913.webp",
+          "width": 857,
+          "height": 1071,
+          "alt": "Furanoya · ภาพร้านจากเอกสาร"
+        }
+      ],
+      "tripStop": "3-5",
+      "tripAnchor": "restaurant-furanoya"
+    },
+    {
+      "name": "Sukeroku · 助六",
+      "day": 4,
+      "notes": [
+        "หมายเหตุ: Goro Ramen หยุดวันพุธ ซึ่งตรงกับวันที่ 23 ธันวาคม จึงเปลี่ยนเป็น Sukeroku"
+      ],
+      "googleRating": "4.1",
+      "map": "https://maps.app.goo.gl/Nq7U9AwdsySLsC8VA",
+      "tabelogRating": "3.27",
+      "tabelog": "https://tabelog.com/hokkaido/A0104/A010403/1018188/",
+      "description": "ร้านราเมนบรรยากาศเรียบง่ายในตัวเมืองฟุราโน่ เสิร์ฟราเมนสไตล์ดั้งเดิม มีทั้งซุปเกลือ โชยุ และมิโซะให้เลือก เมนูน่าลองคือราเมนซุปเกลือ",
+      "id": "sukeroku",
+      "meal": "กลางวัน",
+      "time": "12:00",
+      "menu": "ราเมนซุปเกลือ · ราเมนโชยุ · ราเมนมิโซะ",
+      "hours": "10:25–19:00 · รับออร์เดอร์สุดท้าย 18:45 · หยุดวันพฤหัสบดี (ยกเว้นพฤหัสบดีที่ 5 ของเดือน)",
+      "source": "https://www.hotpepper.jp/strJ000265492/",
+      "date": "2026-12-23",
+      "ratingNote": "คะแนนตามเอกสาร",
+      "photos": [
+        {
+          "src": "images/sukeroku-1-43fe799b.webp",
+          "width": 768,
+          "height": 1024,
+          "alt": "Sukeroku · 助六 · ภาพอาหารจากเอกสาร"
+        },
+        {
+          "src": "images/sukeroku-2-43f49add.webp",
+          "width": 1200,
+          "height": 900,
+          "alt": "Sukeroku · 助六 · ภาพร้านจากเอกสาร"
+        }
+      ],
+      "tripStop": "4-1",
+      "tripAnchor": "restaurant-sukeroku"
+    },
+    {
+      "name": "Yakiniku Shinobi · 焼肉 忍火",
+      "day": 4,
+      "notes": [
+        "ใกล้โรงแรม La Vista Furano Hills · แนะนำให้จอง",
+        "หมายเหตุ: ร้าน Yoshiushi ที่เลือกไว้ไม่ได้ตั้งอยู่ในฟุราโน่ จึงเปลี่ยนเป็น Yakiniku Shinobi ใกล้โรงแรม La Vista Furano Hills"
+      ],
+      "googleRating": "4.6",
+      "map": "https://maps.app.goo.gl/uX4TRNqyWEmVXiq28",
+      "tabelogRating": "3.09",
+      "tabelog": "https://tabelog.com/hokkaido/A0104/A010403/1079580/",
+      "description": "ร้านเนื้อย่างใกล้โรงแรม La Vista Furano Hills ตั้งอยู่ในอาคารโกดังเก่า ตกแต่งภายในด้วยธีมนินจา เมนูเด่นคือฟุราโน่วากิวที่มีให้เลือกหลายส่วน ทั้งคารุบิและเซอร์ลอยน์ หรือสั่งชุดเนื้อรวมมาแบ่งกันย่าง",
+      "id": "yakiniku-shinobi",
+      "meal": "เย็น",
+      "time": "18:00",
+      "menu": "ชุดฟุราโน่วากิวรวม · คารุบิ · เซอร์ลอยน์",
+      "hours": "มื้อเย็น 16:30–22:00 · รับออร์เดอร์อาหารสุดท้าย 21:30 · หยุดวันอังคาร",
+      "source": "https://yakinikushinobi.owst.jp/",
+      "date": "2026-12-23",
+      "ratingNote": "คะแนนตามเอกสาร",
+      "photos": [
+        {
+          "src": "images/yakiniku-shinobi-1-8c4fca19.webp",
+          "width": 1024,
+          "height": 768,
+          "alt": "Yakiniku Shinobi · 焼肉 忍火 · ภาพอาหารจากเอกสาร"
+        },
+        {
+          "src": "images/yakiniku-shinobi-2-64a59949.webp",
+          "width": 900,
+          "height": 1200,
+          "alt": "Yakiniku Shinobi · 焼肉 忍火 · ภาพร้านจากเอกสาร"
+        }
+      ],
+      "tripStop": "4-4",
+      "tripAnchor": "restaurant-yakiniku-shinobi"
+    },
+    {
+      "name": "Hokuto no Oudon",
+      "day": 5,
+      "notes": [],
+      "googleRating": "4.6",
+      "map": "https://maps.app.goo.gl/v4TTKnLHQwW8gVVr7",
+      "tabelogRating": "3.08",
+      "tabelog": "https://tabelog.com/hokkaido/A0108/A010803/1081478/",
+      "description": "ร้านอุด้งในย่านเมืองออนเซ็นโนโบริเบ็ตสึ มีทั้งอุด้งน้ำร้อนและเมนูข้าวหน้าต่าง ๆ ให้เลือก เมนูน่าลองคืออุด้งเอ็นเนื้อตุ๋นรสหวานเค็ม และข้าวหน้าหมูทอดที่ใช้หมูโฮเอจากโนโบริเบ็ตสึ",
+      "id": "hokuto-no-oudon",
+      "meal": "กลางวัน",
+      "time": "14:00",
+      "menu": "อุด้งเอ็นเนื้อตุ๋น · ข้าวหน้าหมูทอด",
+      "hours": "11:30–15:00 · หยุดวันอังคารและพุธ",
+      "source": "https://tabelog.com/hokkaido/A0108/A010803/1081478/",
+      "date": "2026-12-24",
+      "ratingNote": "คะแนนตามเอกสาร",
+      "photos": [
+        {
+          "src": "images/hokuto-no-oudon-1-e8eafce8.webp",
+          "width": 1200,
+          "height": 900,
+          "alt": "Hokuto no Oudon · ภาพอาหารจากเอกสาร"
+        },
+        {
+          "src": "images/hokuto-no-oudon-2-8fffaae2.webp",
+          "width": 1200,
+          "height": 959,
+          "alt": "Hokuto no Oudon · ภาพร้านจากเอกสาร"
+        }
+      ],
+      "tripStop": "5-3",
+      "tripAnchor": "restaurant-hokuto-no-oudon"
+    },
+    {
+      "name": "Aji jiman",
+      "day": 6,
+      "notes": [],
+      "googleRating": "4.2",
+      "map": "https://maps.app.goo.gl/uQsJt8UDVzpJbz6n9",
+      "tabelogRating": "3.09",
+      "tabelog": "https://tabelog.com/hokkaido/A0108/A010803/1069482/",
+      "description": "ร้านราเมนเก่าแก่ในย่านเมืองออนเซ็นที่เปิดมานานกว่า 60 ปี เมนูแนะนำคือราเมนมิโซะและมิโซะแดง ใช้มิโซะคัดสรรจากฮอกไกโดปรุงเป็นน้ำซุปรสเข้มข้น",
+      "id": "aji-jiman",
+      "meal": "กลางวัน",
+      "time": "12:00",
+      "menu": "ราเมนมิโซะ · มิโซะแดง",
+      "hours": "11:30–14:00",
+      "source": "https://www.muromin.jp/view-pdf.php?id=286&pkey=KZ0kbeQCdW#page=5",
+      "date": "2026-12-25",
+      "ratingNote": "คะแนนตามเอกสาร",
+      "photos": [
+        {
+          "src": "images/aji-jiman-1-1036e61d.webp",
+          "width": 884,
+          "height": 1024,
+          "alt": "Aji jiman · ภาพอาหารจากเอกสาร"
+        },
+        {
+          "src": "images/aji-jiman-2-673916d9.webp",
+          "width": 1024,
+          "height": 768,
+          "alt": "Aji jiman · ภาพร้านจากเอกสาร"
+        }
+      ],
+      "tripStop": "6-1",
+      "tripAnchor": "restaurant-aji-jiman"
+    },
+    {
+      "name": "Pizzeria Astra",
+      "day": 6,
+      "notes": [],
+      "googleRating": "4.7",
+      "map": "https://maps.app.goo.gl/n5LqmEd3ti6PekxT8",
+      "tabelogRating": "3.4",
+      "tabelog": "https://tabelog.com/hokkaido/A0108/A010803/1057358/",
+      "description": "ร้านพิซซ่าในย่านเมืองออนเซ็น ใช้เตาฟืนที่สร้างจากหินภูเขาไฟโนโบริเบ็ตสึ อบพิซซ่าทีละถาดให้หอมกรุ่น โดดเด่นด้วยวัตถุดิบท้องถิ่น ทั้งชีสฮอกไกโดและวาซาบิสดจากโนโบริเบ็ตสึ",
+      "id": "pizzeria-astra",
+      "meal": "เย็น",
+      "time": "17:00",
+      "menu": "พิซซ่าเตาฟืน · ชีสฮอกไกโด · พิซซ่าวาซาบิ",
+      "hours": "11:00–16:00 / 17:00–21:00 · มื้อเย็นรับออร์เดอร์สุดท้าย 20:00 · หยุดอังคารและพุธ",
+      "source": "https://noboribetsu-spa.jp/spot/spot0212/",
+      "date": "2026-12-25",
+      "ratingNote": "คะแนนตามเอกสาร",
+      "photos": [
+        {
+          "src": "images/pizzeria-astra-1-a071c559.webp",
+          "width": 768,
+          "height": 1024,
+          "alt": "Pizzeria Astra · ภาพอาหารจากเอกสาร"
+        },
+        {
+          "src": "images/pizzeria-astra-2-2a33fed1.webp",
+          "width": 804,
+          "height": 603,
+          "alt": "Pizzeria Astra · ภาพร้านจากเอกสาร"
+        }
+      ],
+      "tripStop": "6-4",
+      "tripAnchor": "restaurant-pizzeria-astra"
+    },
+    {
+      "name": "Ohiso Nijo Market · สาขาหลัก",
+      "day": 7,
+      "notes": [
+        "มีสาขาหลัก สาขา 2 และสาขา 3 ใกล้กันในย่านตลาดนิโจ"
+      ],
+      "googleRating": null,
+      "map": "https://www.google.com/maps/search/?api=1&query=%E6%9C%AD%E5%B9%8C%E4%BA%8C%E6%9D%A1%E5%B8%82%E5%A0%B4+%E5%A4%A7%E7%A3%AF+%E6%9C%AC%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%973%E6%9D%A1%E6%9D%B12%E4%B8%81%E7%9B%AE",
+      "tabelogRating": "3.52",
+      "tabelog": "https://tabelog.com/hokkaido/A0101/A010103/1035973/",
+      "description": "ร้านอาหารทะเลในตลาดนิโจ มีทั้งข้าวหน้าปลาดิบ ซาชิมิ และอาหารปรุงสุกให้เลือก เช่น ปลาย่าง ปูย่าง และปลาหมึกย่าง",
+      "id": "ohiso-nijo-market",
+      "meal": "กลางวัน",
+      "time": "12:15",
+      "menu": "ปลาย่าง · ปูย่าง · ปลาหมึกย่าง",
+      "hours": "สาขาหลัก 07:30–15:30 / 17:00–21:00 · รอบกลางวันรับออร์เดอร์สุดท้าย 15:00",
+      "source": "https://ohiso.jp/news/post/554/",
+      "date": "2026-12-26",
+      "ratingNote": "Tabelog ตรวจเมื่อ 7 ธันวาคม 2569",
+      "photos": [
+        {
+          "src": "images/ohiso-nijo-market-1-07f93db5.webp",
+          "width": 1200,
+          "height": 900,
+          "alt": "Ohiso Nijo Market · สาขาหลัก · ภาพอาหารจากเอกสาร"
+        },
+        {
+          "src": "images/ohiso-nijo-market-2-0fa2480a.webp",
+          "width": 1018,
+          "height": 764,
+          "alt": "Ohiso Nijo Market · สาขาหลัก · ภาพร้านจากเอกสาร"
+        }
+      ],
+      "tripStop": "7-2",
+      "tripAnchor": "restaurant-ohiso-nijo-market"
+    },
+    {
+      "name": "Gyuzen Sapporo Station Street store",
+      "day": 7,
+      "notes": [
+        "อยู่ที่ชั้น 11 ของตึก 桂和北1条ビル - Keiwa Kita 1-jo Building"
+      ],
+      "googleRating": "4.1",
+      "map": "https://maps.app.goo.gl/hYqKLfEUit3DZKQZ6",
+      "tabelogRating": "3.05",
+      "tabelog": "https://tabelog.com/hokkaido/A0101/A010102/1052760/",
+      "description": "ร้านชาบูและสุกี้ยากี้ญี่ปุ่น มีบุฟเฟต์ให้เลือกหลายระดับ ทั้งเนื้อวัว เนื้อหมู และคุโรเกะวากิวตามคอร์สที่เลือก",
+      "id": "gyuzen-sapporo-station-street",
+      "meal": "เย็น",
+      "time": "17:00",
+      "menu": "บุฟเฟต์ชาบู · สุกี้ยากี้ · สุกิชาบู",
+      "hours": "17:00–23:30 · รับออร์เดอร์อาหารสุดท้าย 22:30 · ปิด 31 ธันวาคม–3 มกราคม",
+      "source": "https://gyuzen-ekimae.com/",
+      "date": "2026-12-26",
+      "ratingNote": "คะแนนตามเอกสาร",
+      "photos": [
+        {
+          "src": "images/gyuzen-sapporo-station-street-1-2b06353f.webp",
+          "width": 1200,
+          "height": 865,
+          "alt": "Gyuzen Sapporo Station Street store · ภาพอาหารจากเอกสาร"
+        },
+        {
+          "src": "images/gyuzen-sapporo-station-street-2-6c89f10b.webp",
+          "width": 820,
+          "height": 1030,
+          "alt": "Gyuzen Sapporo Station Street store · ภาพร้านจากเอกสาร"
+        }
+      ],
+      "tripStop": "7-4",
+      "tripAnchor": "restaurant-gyuzen-sapporo-station-street"
+    },
+    {
+      "name": "Hyousetsu No Mon",
+      "day": 8,
+      "notes": [],
+      "googleRating": "4.3",
+      "map": "https://maps.app.goo.gl/MfPB7Wk8tn6uDYzJ9",
+      "tabelogRating": "3.52",
+      "tabelog": "https://tabelog.com/hokkaido/A0101/A010103/1000328/",
+      "description": "ร้านอาหารปูเก่าแก่ในย่านซูซูกิโนะ มีทั้งปูทาราบะ ปูหิมะ และปูขนให้เลือกชิมในหลากหลายรูปแบบ เมนูเด่นคือปูย่างถ่าน ชาบูปู และเทมปุระปู",
+      "id": "hyousetsu-no-mon",
+      "meal": "เย็น",
+      "time": "18:00",
+      "menu": "ปูย่างถ่าน · ชาบูปู · เทมปุระปู",
+      "hours": "มื้อเย็น 16:30–22:30 · รับออร์เดอร์อาหารสุดท้าย 20:30",
+      "source": "https://www.hyousetsu.co.jp/sp/news/detail.php?id=183",
+      "date": "2026-12-27",
+      "ratingNote": "คะแนนตามเอกสาร",
+      "photos": [
+        {
+          "src": "images/hyousetsu-no-mon-1-598379e1.webp",
+          "width": 768,
+          "height": 1024,
+          "alt": "Hyousetsu No Mon · ภาพอาหารจากเอกสาร"
+        },
+        {
+          "src": "images/hyousetsu-no-mon-2-541da72a.webp",
+          "width": 1024,
+          "height": 768,
+          "alt": "Hyousetsu No Mon · ภาพร้านจากเอกสาร"
+        }
+      ],
+      "tripStop": "8-4",
+      "tripAnchor": "restaurant-hyousetsu-no-mon"
+    },
+    {
+      "name": "Café Sky Library",
+      "day": 9,
+      "notes": [
+        "ชั้น 4 ของโรงแรม Portom International Hokkaido"
+      ],
+      "googleRating": "4.7",
+      "map": "https://maps.app.goo.gl/bNzLg6UkKQx6CSBB8",
+      "tabelogRating": "3.2",
+      "tabelog": "https://tabelog.com/hokkaido/A0107/A010701/1064469/",
+      "description": "คาเฟ่บรรยากาศสงบบนชั้น 4 ของโรงแรม Portom International Hokkaido ตกแต่งด้วยหนังสือศิลปะและวัฒนธรรมญี่ปุ่น พร้อมที่นั่งโซฟานั่งสบาย มีทั้งพาสต้า ฟิชเบอร์เกอร์ ขนม และเครื่องดื่ม เหมาะสำหรับมื้อเย็นง่าย ๆ",
+      "id": "cafe-sky-library",
+      "meal": "เย็น",
+      "time": "17:00",
+      "menu": "พาสต้า · ฟิชเบอร์เกอร์ · ขนมและเครื่องดื่ม",
+      "hours": "11:00–21:00 · รับออร์เดอร์อาหารสุดท้าย 20:00 · เครื่องดื่ม 20:30",
+      "source": "https://www.hokkaido-airports.com/ja/new-chitose/spend/shop/304/",
+      "date": "2026-12-28",
+      "ratingNote": "คะแนนตามเอกสาร",
+      "photos": [
+        {
+          "src": "images/cafe-sky-library-1-683417db.webp",
+          "width": 1024,
+          "height": 768,
+          "alt": "Café Sky Library · ภาพอาหารจากเอกสาร"
+        },
+        {
+          "src": "images/cafe-sky-library-2-84e5df10.webp",
+          "width": 1024,
+          "height": 768,
+          "alt": "Café Sky Library · ภาพร้านจากเอกสาร"
+        }
+      ],
+      "tripStop": "9-5",
+      "tripAnchor": "restaurant-cafe-sky-library"
+    }
+  ]
+}

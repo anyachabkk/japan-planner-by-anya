@@ -46,6 +46,32 @@ if(day7&&!document.querySelector('#restaurant-marako-thai-karaoke')){const card=
 const restaurantSearchInput=document.querySelector('#q');const restaurantSearchCards=[...document.querySelectorAll('.card')];restaurantSearchInput.oninput=()=>{let n=0,x=restaurantSearchInput.value.toLowerCase();restaurantSearchCards.forEach(c=>{const ok=!x||c.dataset.search.toLowerCase().includes(x);c.hidden=!ok;if(ok)n++});document.querySelectorAll('.day').forEach(s=>s.hidden=!s.querySelector('.card:not([hidden])'));document.querySelector('#empty').style.display=n?'none':'block'};
 </script></body></html>
 <script>
+const cakeOpeningHours={
+  'esper-ito-odori':'11:00–21:00 · รับออร์เดอร์สุดท้าย 20:30 · ไม่มีวันหยุดประจำ (อาจหยุดช่วงปีใหม่)',
+  'sapporo-kaniya-honten':'จันทร์–ศุกร์ 11:00–15:00 / 17:00–22:30 · เสาร์–อาทิตย์และวันหยุดนักขัตฤกษ์ 11:00–22:30 · เปิดทุกวัน',
+  'a-bientot-furano':'12:00–22:00 · รับออร์เดอร์สุดท้าย 21:00 · หยุดวันอังคาร',
+  'yoichiya-uni-specialty':'10:00–17:00 · รับออร์เดอร์สุดท้าย 16:30 · ไม่มีวันหยุดประจำ',
+  'yakiniku-nikumasu':'จันทร์–เสาร์ 17:00–24:00 · อาทิตย์และวันหยุดนักขัตฤกษ์ 17:00–23:00 · เปิดทุกวัน',
+  'ramen-yoshiyama-shotengai':'11:00–22:30 · รับออร์เดอร์สุดท้าย 22:00 · เปิดทุกวัน',
+  'hokkaido-robatayaki-kagari':'17:00–23:00 · รับออร์เดอร์อาหารสุดท้าย 22:00 / เครื่องดื่ม 22:30 · เปิดทุกวัน',
+  'fujimatsu-view-restaurant':'11:00–16:00 · หยุดวันอังคารและวันพุธ · วันหยุดอาจเปลี่ยนแปลง',
+  'naraya-cafe':'10:30–17:00 (ธ.ค.–ก.พ.) · หยุดวันพุธและพฤหัสบดีที่ 4 ของเดือน · มีช่วงปิดฤดูหนาวกลาง–ปลาย ม.ค.',
+  'youraku':'11:30–14:30 · มื้อเย็นปิดให้บริการชั่วคราว · หยุดวันพุธ',
+  'gyoko-no-eki-totoco-odawara':'ชั้น 1 09:00–17:00 · ชั้น 2 10:00–17:00 (รับออร์เดอร์สุดท้าย 16:00) · ชั้น 3 วันธรรมดา 10:59–16:00 (รับออร์เดอร์สุดท้าย 15:00) / เสาร์–อาทิตย์ 10:30–17:00 (รับออร์เดอร์สุดท้าย 16:00) · เปิดทุกวัน',
+  'torimero-shinjuku-godzilla-road':'จันทร์–ศุกร์ 16:00–07:00 ของวันถัดไป / เสาร์–อาทิตย์ 12:00–07:00 ของวันถัดไป · ไม่มีวันหยุด',
+  'marako-thai-karaoke':'19:00–05:00 ของวันถัดไป · เปิดทุกวัน',
+  'wagyu-hormone-waigaya':'11:30–15:00 (จันทร์–ศุกร์ รับออร์เดอร์สุดท้าย 14:00 / เสาร์–อาทิตย์และวันหยุดนักขัตฤกษ์ 14:30) / 17:00–22:30 (รับออร์เดอร์สุดท้าย 21:30) · วันหยุดไม่แน่นอน',
+  'yamamoto-no-hamburg-kichijoji':'จันทร์–ศุกร์ 11:00–15:30 (รับออร์เดอร์สุดท้าย 15:00) / 17:00–22:00 (รับออร์เดอร์สุดท้าย 21:30) · เสาร์–อาทิตย์และวันหยุดนักขัตฤกษ์ 11:00–22:00 (รับออร์เดอร์สุดท้าย 21:30) · โดยทั่วไปเปิดทุกวัน ยกเว้น 31 ธ.ค.–1 ม.ค.',
+  'gyukatsu-aona-shinjuku':'11:00–24:00 · รับออร์เดอร์สุดท้าย 23:30 · เปิดทุกวัน',
+  'tonkyu-atre-ueno':'11:00–22:30 · รับออร์เดอร์สุดท้าย 21:30 · เปิดทุกวัน (ตามเวลาศูนย์ Atre Ueno)',
+  'kanimura-ueno-honten':'11:30–22:00 · เปิดทุกวัน',
+  'mensho-taketora-shinjuku':'11:00–09:00 ของวันถัดไป · เปิดทุกวัน'
+};
+const openingStyle=document.createElement('style');openingStyle.textContent='.checked-note{margin:18px 0;color:#756d80;font-size:13px}.opening{margin-top:13px;padding-top:10px;border-top:1px solid var(--l)}.opening p{margin:3px 0}.hours{font-size:13px;color:#625a6e}';document.head.appendChild(openingStyle);
+const checkedNote=document.createElement('p');checkedNote.className='checked-note';checkedNote.textContent='ตรวจสอบเวลาเปิด–ปิดร้านเมื่อ 7 ธันวาคม 2569 · เวลาท้องถิ่นญี่ปุ่น';document.querySelector('#main').prepend(checkedNote);
+Object.entries(cakeOpeningHours).forEach(([id,hours])=>{const card=document.querySelector('#restaurant-'+id);if(!card)return;const opening=document.createElement('div');opening.className='opening';opening.innerHTML='<p class="hours"><strong>เวลาเปิด/ปิดร้าน</strong> · '+hours+'</p>';card.querySelector('.links').before(opening);card.dataset.search+=' '+hours});
+</script>
+<script>
 (() => {
   const style = document.createElement('style');
   style.textContent = '.photos{position:relative}.photos::after{content:"แตะเพื่อดูภาพใหญ่";position:absolute;right:10px;bottom:10px;z-index:3;padding:6px 9px;border:1px solid rgba(255,255,255,.34);border-radius:999px;color:#fff;background:rgba(47,39,61,.78);font-size:11px;line-height:1.2;pointer-events:none}.photos img{cursor:zoom-in}.cake-image-viewer{width:min(94vw,1100px);max-width:94vw;padding:16px;border:0;border-radius:16px;background:#261f31}.cake-image-viewer::backdrop{background:rgba(38,32,49,.95)}.cake-image-viewer img{display:block;width:auto;max-width:100%;max-height:82vh;margin:auto;object-fit:contain}.cake-image-viewer button{display:block;margin:0 0 10px auto;padding:6px 13px;border:1px solid rgba(255,255,255,.35);border-radius:999px;color:#fff;background:rgba(255,255,255,.1);font:inherit;cursor:pointer}.cake-image-viewer p{margin:10px 0 0;color:rgba(255,255,255,.84);text-align:center;font-size:13px}';

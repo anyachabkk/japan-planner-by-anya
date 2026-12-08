@@ -63,6 +63,9 @@
     if(towerStop&&clockStop){towerStop.querySelector('strong').textContent='Sapporo TV Tower · Clock Tower';towerStop.querySelector('span').textContent='ชมวิวเมืองซัปโปโรและถ่ายรูปแลนด์มาร์กสำคัญ';clockStop.remove()}
     const roadsideStop=[...document.querySelectorAll('#day-2 .activity')].find(activity=>activity.textContent.includes('Roadside station Shizentaikan Shimukappu'));
     if(roadsideStop){const note=roadsideStop.querySelector('span');if(note)note.textContent='แวะพักขาและถ่ายรูป · จุดที่หนาวสุดของ Hokkaido'}
+    const bluePondStop=[...document.querySelectorAll('#day-2 .activity')].find(activity=>activity.textContent.includes('Shirogane Blue Pond'));
+    const shirahigeStop=[...document.querySelectorAll('#day-2 .activity')].find(activity=>activity.textContent.includes('Shirahige Waterfall'));
+    if(bluePondStop&&shirahigeStop){bluePondStop.querySelector('strong').textContent='Shirogane Blue Pond · Shirahige Waterfall';const note=bluePondStop.querySelector('span')||bluePondStop.appendChild(document.createElement('span'));note.textContent='บ่อน้ำสีฟ้าและน้ำตก จุดถ่ายภาพสำคัญของบิเอะ';shirahigeStop.closest('.stop').remove()}
     const odoriStop=[...document.querySelectorAll('#day-1 .stop')].find(stop=>stop.textContent.includes('เดินเล่น Odori Park'));
     const towerStopCombined=[...document.querySelectorAll('#day-1 .stop')].find(stop=>stop.textContent.includes('Sapporo TV Tower'));
     if(odoriStop&&towerStopCombined){odoriStop.querySelector('strong').textContent='เดินเล่น Odori Park · Sapporo TV Tower · Clock Tower';odoriStop.querySelector('span').textContent='ถ่ายรูปสวน Odori · ชมวิวเมืองซัปโปโรและถ่ายรูปแลนด์มาร์กสำคัญ';towerStopCombined.remove()}
@@ -73,9 +76,11 @@
     const tonkyuStop=[...document.querySelectorAll('#day-10 .activity')].find(activity=>activity.textContent.includes('Lunch · Tonkyu Atre Ueno'));
     if(tonkyuStop){const note=tonkyuStop.querySelector('span')||tonkyuStop.appendChild(document.createElement('span'));note.textContent='ตัวเลือก · แยกทานตามอัธยาศัยใน Ueno ได้'}
     const kaniStop=[...document.querySelectorAll('#day-10 .activity')].find(activity=>activity.textContent.includes('Kaisen Sushi Buffet Dining Kanimura Ueno Honten'));
-    if(kaniStop){const note=kaniStop.querySelector('span')||kaniStop.appendChild(document.createElement('span'));note.className='reservation-highlight';note.innerHTML='<strong>ไฮไลต์: แจ้งจองได้ล่วงหน้า</strong><br>บุฟเฟต์ปู อาหารทะเล และซูชิ'}
+    if(kaniStop){const note=kaniStop.querySelector('span')||kaniStop.appendChild(document.createElement('span'));note.className='';note.textContent='บุฟเฟต์ปู อาหารทะเล และซูชิ'}
     const menshoStop=[...document.querySelectorAll('#day-11 .activity')].find(activity=>activity.textContent.includes('Lunch · Mensho Taketora Shinjuku'));
     if(menshoStop){const note=menshoStop.querySelector('span')||menshoStop.appendChild(document.createElement('span'));note.textContent='ตัวเลือก · หาทานได้ตามอัธยาศัย'}
+    const nandaAnchorStop=[...document.querySelectorAll('#day-1 .activity')].find(activity=>activity.textContent.includes('Dinner · Sapporo Kaniya Honten'));
+    if(nandaAnchorStop&&!document.querySelector('#day-1 .nanda-option')){const option=document.createElement('div');option.className='stop nanda-option';option.innerHTML='<div class="time">18:00</div><div class="dot-line"></div><div class="activity"><strong>ตัวเลือก · NANDA บุฟเฟต์ปู</strong></div>';nandaAnchorStop.closest('.stop').insertAdjacentElement('afterend',option)}
   </script>
   <script>
     const tripSearch=document.querySelector('#trip-search');
@@ -85,7 +90,7 @@
     window.addEventListener('scroll',toggleTripGoTop,{passive:true});toggleTripGoTop();tripGoTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
   </script>
 <script>
-const restaurantAnchorMap=[['Esper Ito Odori','esper-ito-odori'],['Sapporo Kaniya','sapporo-kaniya-honten'],['A bientot Furano','a-bientot-furano'],['Yoichiya Uni Specialty Restaurant-Otaru Canal','yoichiya-uni-specialty'],['Yoichiya Uni Specialty','yoichiya-uni-specialty'],['Yakiniku Nikumasu','yakiniku-nikumasu'],['Ramen Yoshiyama Shotengai','ramen-yoshiyama-shotengai'],['Hokkaido Robatayaki Kagari','hokkaido-robatayaki-kagari'],['Naraya Cafe','naraya-cafe'],['Yoraku','youraku'],['Gyokō no Eki TOTOCO Odawara','gyoko-no-eki-totoco-odawara'],['Torimero Shinjuku Higashiguchi Godzilla Road','torimero-shinjuku-godzilla-road'],['ร้านอาหารมะละกอ Marako Thai Karaoke','marako-thai-karaoke'],['和牛ホルโมンWAIGAYA','wagyu-hormone-waigaya'],['和牛ホルモンWAIGAYA','wagyu-hormone-waigaya'],['Yamamoto no Hamburg Kichijoji','yamamoto-no-hamburg-kichijoji'],['Yamamoto no Hamburg','yamamoto-no-hamburg-kichijoji'],['Gyukatsu Aona Shinjuku','gyukatsu-aona-shinjuku'],['Tonkyu Atre Ueno','tonkyu-atre-ueno'],['Kanimura','kanimura-ueno-honten'],['Mensho Taketora Shinjuku','mensho-taketora-shinjuku']];
+const restaurantAnchorMap=[['Esper Ito Odori','esper-ito-odori'],['Sapporo Kaniya','sapporo-kaniya-honten'],['NANDA','nanda'],['A bientot Furano','a-bientot-furano'],['Yoichiya Uni Specialty Restaurant-Otaru Canal','yoichiya-uni-specialty'],['Yoichiya Uni Specialty','yoichiya-uni-specialty'],['Yakiniku Nikumasu','yakiniku-nikumasu'],['Ramen Yoshiyama Shotengai','ramen-yoshiyama-shotengai'],['Hokkaido Robatayaki Kagari','hokkaido-robatayaki-kagari'],['Naraya Cafe','naraya-cafe'],['Yoraku','youraku'],['Gyokō no Eki TOTOCO Odawara','gyoko-no-eki-totoco-odawara'],['Torimero Shinjuku Higashiguchi Godzilla Road','torimero-shinjuku-godzilla-road'],['ร้านอาหารมะละกอ Marako Thai Karaoke','marako-thai-karaoke'],['和牛ホルモンWAIGAYA','wagyu-hormone-waigaya'],['和牛ホルモンWAIGAYA','wagyu-hormone-waigaya'],['Yamamoto no Hamburg Kichijoji','yamamoto-no-hamburg-kichijoji'],['Yamamoto no Hamburg','yamamoto-no-hamburg-kichijoji'],['Gyukatsu Aona Shinjuku','gyukatsu-aona-shinjuku'],['Tonkyu Atre Ueno','tonkyu-atre-ueno'],['Kanimura','kanimura-ueno-honten'],['Mensho Taketora Shinjuku','mensho-taketora-shinjuku']];
 document.querySelectorAll('.activity strong').forEach(el=>{const found=restaurantAnchorMap.find(([name])=>el.textContent.includes(name));if(found){const a=document.createElement('a');a.href='../restaurant/index.html#restaurant-'+found[1];a.textContent=el.textContent;a.className='restaurant-link';el.replaceChildren(a)}});
 </script>
 <script>
@@ -108,7 +113,7 @@ const tripDocumentImageRoot='../assets/trip-document-10-20-dec-2026/';
 document.querySelectorAll('.activity').forEach(activity=>{const text=activity.textContent;const matches=tripDocumentImages.filter(([label])=>text.includes(label));const files=[...new Set(matches.flatMap(([,images])=>images))];if(!files.length)return;const gallery=document.createElement('div');gallery.className='trip-doc-gallery';files.forEach(file=>{const label=document.createElement('span');label.className='trip-doc-image';const img=document.createElement('img');img.src=tripDocumentImageRoot+file;img.alt=text+' ภาพจากเอกสาร';img.loading='lazy';label.appendChild(img);gallery.appendChild(label)});activity.appendChild(gallery)});
 </script>
 <script>
-const restaurantTripImages={'Torimero Shinjuku Higashiguchi Godzilla Road':['../assets/restaurant-document-10-20-dec-2026/image24.png'],'ร้านอาหารมะละกอ Marako Thai Karaoke':['../assets/restaurant-document-10-20-dec-2026-v3/image26.png','../assets/restaurant-document-10-20-dec-2026-v3/image18.png'],'FUJIMATSU VIEW RESTAURANT / FUJIMATSU COFFEE':['../assets/restaurant-document-10-20-dec-2026-v3/image12.png']};
+const restaurantTripImages={'Torimero Shinjuku Higashiguchi Godzilla Road':['../assets/restaurant-document-10-20-dec-2026/image24.png'],'ร้านอาหารมะละกอ Marako Thai Karaoke':['../assets/restaurant-document-10-20-dec-2026-v3/image26.png','../assets/restaurant-document-10-20-dec-2026-v3/image18.png'],'ตัวเลือก · NANDA':['../assets/restaurant-document-10-20-dec-2026-v3/nanda-1.png'],'FUJIMATSU VIEW RESTAURANT / FUJIMATSU COFFEE':['../assets/restaurant-document-10-20-dec-2026-v3/image12.png']};
 document.querySelectorAll('.activity').forEach(activity=>{const match=Object.entries(restaurantTripImages).find(([label])=>activity.textContent.includes(label));if(!match)return;const gallery=document.createElement('div');gallery.className='trip-doc-gallery';match[1].forEach(file=>{const label=document.createElement('span');label.className='trip-doc-image';const img=document.createElement('img');img.src=file;img.alt=match[0]+' ภาพร้านอาหาร';img.loading='lazy';label.appendChild(img);gallery.appendChild(label)});activity.appendChild(gallery)});
 </script>
 <dialog id="trip-photo-viewer" class="trip-photo-viewer"><button type="button" aria-label="ปิดภาพ">×</button><img alt="ภาพขยายจากเอกสารการเดินทาง"></dialog>
@@ -160,6 +165,41 @@ document.querySelectorAll('.activity').forEach(activity=>{
   window.addEventListener('resize', updateActive);
   window.addEventListener('hashchange', () => requestAnimationFrame(updateActive));
   requestAnimationFrame(updateActive);
+})();
+</script>
+<script>
+(() => {
+  const style=document.createElement('style');
+  style.textContent='.day-head .day-date{display:block!important;margin-top:3px!important;font-size:14px!important;white-space:nowrap}.day-head{align-items:flex-start!important}';
+  document.head.appendChild(style);
+  document.querySelectorAll('.day-head').forEach(head=>{const kicker=head.querySelector('.day-kicker'),date=head.querySelector('.day-date');if(kicker&&date&&date.parentElement!==kicker.parentElement)kicker.insertAdjacentElement('afterend',date)});
+})();
+</script>
+<script>
+(() => {
+  const attractions=['Moiwa','Odori Park','Sapporo TV Tower','Clock Tower','Sapporo Christmas Market','Roadside station Shizentaikan Shimukappu','Furano Ski Resort','Shirogane Blue Pond','Shirahige Waterfall','Ningle Terrace','Otaru Canal','Sakaimachi Street','Hill of the Buddha','Tanukikoji','Higashiyama Lake','Gotemba Premium Outlets','Owakudani','Hakone Gora Park','Naraya Cafe','Hayakawa River','Ajisai Bridge','Hakone Sightseeing Cruise','Odawara Castle','Minaka Odawara','The Making of Harry Potter','Roppongi Keyakizaka','Inokashira Park','Kichijoji Sunroad','Harmonica Yokocho','Koami Shrine','Ameyoko','ตึกม่วง'];
+  const style=document.createElement('style');
+  style.textContent='.place-label{display:inline-flex;margin-top:7px;padding:4px 9px;border:1px solid #bdb5d5;border-radius:999px;color:#51466b;background:#f2eff8;font-size:13px;font-weight:700;text-decoration:none}.place-label:hover{background:#cbc3e3}';
+  document.head.appendChild(style);
+  document.querySelectorAll('.activity').forEach(activity=>{
+    if(activity.querySelector('.restaurant-label')||activity.querySelector('.place-label'))return;
+    if(!attractions.some(name=>activity.textContent.includes(name)))return;
+    const day=activity.closest('.day');
+    if(!day)return;
+    const label=document.createElement('a');
+    label.className='place-label';
+    label.href='../travel/index.html#'+day.id;
+    label.textContent='ดูเส้นทางการเดินทาง ↗';
+    activity.appendChild(label);
+  });
+})();
+</script>
+<script>
+(() => {
+  document.querySelectorAll('#day-7 .activity').forEach(activity=>{
+    if(!activity.textContent.includes('ร้านอาหารมะละกอ Marako Thai Karaoke'))return;
+    activity.querySelectorAll(':scope > span,.trip-doc-gallery').forEach(element=>element.remove());
+  });
 })();
 </script>
 </body>

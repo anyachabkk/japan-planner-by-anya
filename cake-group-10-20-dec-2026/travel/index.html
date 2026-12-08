@@ -66,6 +66,20 @@
     };
     detailedRoutes[8]=[['10:00','Hotel Amanek Shinjuku Kabukicho → Ikebukuro Station','นั่งรถไฟ Studio Tour Tokyo Express ได้ถ้ามีรอบ และขบวนรถไฟสายนี้มีการตกแต่งในธีม Harry Potter ด้วย','https://maps.app.goo.gl/7KyCwPyDPAFrk3CW9'],['10:00','JR Ikebukuro → Toshimaen Station → The Making of Harry Potter','เส้นทางไป Warner Bros. Studio Tour Tokyo','https://maps.app.goo.gl/rz3vh2DtU2evUT9W7'],['16:00','The Making of Harry Potter → Roppongi Keyakizaka Dori','ชมไฟประดับที่ Roppongi เวลา 17:00','https://maps.app.goo.gl/y2rmLAQKHCQJwzff6'],['18:00','Roppongi Keyakizaka Dori → 和牛ホルモンWAIGAYA','เปลี่ยนสาย 1 ครั้ง · เดินจาก Shinjuku-sanchome Station ไปที่ร้านประมาณ 4 นาที · มื้อเย็นประมาณ 19:00','https://www.google.com/maps/dir/?api=1&origin=Roppongi+Keyakizaka+Dori&destination=Wagyu+Hormone+WAIGAYA'],['21:00','和牛ホルモンWAIGAYA → Hotel Amanek Shinjuku Kabukicho','เดินทางกลับโรงแรม','https://www.google.com/maps/dir/?api=1&origin=Wagyu+Hormone+WAIGAYA&destination=Hotel+Amanek+Shinjuku+Kabukicho']];
     document.querySelectorAll('.route-note').forEach(note=>{note.innerHTML=note.textContent.replace(/Mapcode:?\s*[0-9][0-9\s*]*/gi,match=>'<strong class="mapcode-highlight">'+match.trim()+'</strong>')});
+    detailedRoutes[1][2][1]='Hotel Abest Sapporo → Esper Ito Odori';
+    detailedRoutes[1][3][0]='13:00';
+    detailedRoutes[1][3][1]='Esper Ito Odori → Odori Park → Sapporo TV Tower · Clock Tower';
+    detailedRoutes[1][3][2]='เดินเล่นและถ่ายรูปสวน Odori · ชมวิวเมืองซัปโปโรและถ่ายรูปแลนด์มาร์กสำคัญ';
+    detailedRoutes[2]=[['08:00','Hotel Abest Sapporo → Roadside station Shizentaikan Shimukappu','วันนี้จ้างคนขับรถ · แวะพักตามกำหนดการประมาณ 10:30','https://maps.app.goo.gl/r2Y9zh1QruNmTVzs9'],['10:30','Roadside station Shizentaikan Shimukappu → Furano Ski Resort Zone Furano','','https://maps.app.goo.gl/gkZ3wvafXStSZSyJ8'],['13:00','Furano Ski Resort Zone Furano → A bientot Furano','','https://maps.app.goo.gl/L8nH76NjwP9Qbop7A'],['14:00','A bientot Furano → Shirogane Blue Pond · Shirahige Waterfall (Biei)','บ่อน้ำสีฟ้าและน้ำตก จุดถ่ายภาพสำคัญของบิเอะ','https://maps.app.goo.gl/aNR6hwX7NwqjkbKMA'],['16:00','Shirogane Blue Pond · Shirahige Waterfall (Biei) → Ningle Terrace','','https://maps.app.goo.gl/YgEE1ifnMiN1dPpU8'],['17:00','Ningle Terrace → Furano Marche (ซุปเปอร์)','','https://maps.app.goo.gl/HVSdMV3vdG5HsmqQ9'],['18:00','Furano Marche → FURANO SKY BLUE (Airbnb)','','https://maps.app.goo.gl/7mHuY4AfDeis6FB18']];
+    detailedRoutes[4]=[['09:00','VESSEL HOTEL CAMPANA SUSUKINO → Hill of the Buddha','รถไฟใต้ดินต่อรถเมล์สาย 106 หรือ 102 · หากเช่ารถสามารถใช้รถส่วนตัวได้','https://maps.app.goo.gl/SP7dB7sjwQ2TC47L6'],['12:00','Hill of the Buddha → Ramen Yoshiyama Shotengai','ร้านอาหารที่แนะนำ','https://maps.app.goo.gl/AChS8fzdD4aYBQFN7'],['13:00','Ramen Yoshiyama Shotengai → Tanukikoji Shopping Street','ช้อปปิ้งถนนคนเดินในร่ม','https://maps.app.goo.gl/DStmCAiMhd9Guzhw7'],['17:00','Tanukikoji Shopping Street → VESSEL HOTEL CAMPANA SUSUKINO','ช้อปปิ้งเสร็จเดินกลับโรงแรมได้เลย','https://maps.app.goo.gl/NUNNAffpMfwPRDA99'],['19:00','VESSEL HOTEL CAMPANA SUSUKINO → Hokkaido Robatayaki Kagari','เดินเพียง 2 นาที','https://maps.app.goo.gl/VK6Tb4tYcZVfEjVP8']];
+    detailedRoutes[6][6]=['13:00','Youraku → Hayakawa River','เดินเที่ยวชมบริเวณริมแม่น้ำ','https://maps.app.goo.gl/dxVqVXM8uNcpj7bG6'];
+    detailedRoutes[6][7]=['13:30','Hayakawa River → Ajisai Bridge','ชมวิวริมแม่น้ำ','https://maps.app.goo.gl/zCCRzEhBNeqSGF7K9'];
+    detailedRoutes[6][8]=['14:00','Ajisai Bridge → Hakone Sightseeing Cruise Motohakone-ko Pier','ล่องเรือชมวิวทะเลสาบอาชิ มีเรือท่องเที่ยวตกแต่งเป็นเรือโจรสลัด สามารถชมวิวภูเขาไฟฟูจิและธรรมชาติรอบทะเลสาบได้ · Mapcode 57 094 631*84 · Round trip ไป–กลับ ระหว่าง Motohakone และ Togendai','https://maps.app.goo.gl/sts2sV3t1kYa59bZ7'];
+    detailedRoutes[10]=[['10:00','Hotel Amanek Shinjuku Kabukicho → Koami Shrine','คนเยอะมาก ควรเผื่อเวลา','https://maps.app.goo.gl/Jwd2gu9c9UGAcNba6'],['12:00','Koami Shrine → Tonkyu Atre Ueno','ตัวเลือกมื้อกลางวัน · แยกทานตามอัธยาศัยใน Ueno ได้','https://maps.app.goo.gl/ati47XurTh88EbwdA'],['14:00','Tonkyu Atre Ueno → Ameyoko Market','เดินเล่นและช้อปปิ้ง','https://maps.app.goo.gl/ati47XurTh88EbwdA'],['17:00','Ameyoko Market → Kanimura Ueno Main Store','ร้านอาหารเย็น · แจ้งจองได้ล่วงหน้า','https://maps.app.goo.gl/JrRBrh8k23zFijgW7'],['19:00','Kanimura Ueno Main Store → Hotel Amanek Shinjuku Kabukicho','ขึ้นสถานีที่ใกล้ที่สุด แนะนำเส้นทางเดิมจากโรงแรม','https://maps.app.goo.gl/McystA2DWecWrKPZ8']];
+    detailedRoutes[10][1][3]='https://www.google.com/maps/search/?api=1&query=Tonkyu+Atre+Ueno';
+    detailedRoutes[10][2][3]='https://www.google.com/maps/dir/?api=1&origin=Tonkyu+Atre+Ueno&destination=Ameyoko+Market';
+    detailedRoutes[1].splice(7,0,['18:00','ตัวเลือกมื้อเย็น · NANDA บุฟเฟต์ปู','ตัวเลือกแทน Sapporo Kaniya · Cyber City Building · B2F · 9,980 เยน / 90 นาที','https://www.google.com/maps/search/?api=1&query=NANDA+Seafood+Buffet+Sapporo']);
+    detailedRoutes[1][8]=['20:00','Hotel Abest Sapporo','เดินทางกลับโรงแรม · พักผ่อนตามอัธยาศัย','https://maps.app.goo.gl/SydzSq1qrmpAJhgGA'];
     detailedRoutes[11]=[['11:00','Hotel Amanek Shinjuku Kabukicho → Narita Airport','เดินทางไปสนามบินด้วยบริการคนขับรถ','']];
     const routeImages={1:[[],[],['image11.png','image16.png'],['image19.png'],[],[],[],[]],4:[['image18.png','image15.png'],['image4.png','image6.png'],[],[],[]],6:[[],[],['image1.png'],[],[],[],[],[],[],[]],8:[['image10.png'],['image7.png'],['image14.png'],['image3.png','image13.png'],[]],9:[['image20.png'],[],[],[],['image9.png']],10:[['image5.png','image12.png'],['image8.png'],[],['image17.png']],11:[['image2.jpg']]};
     const routeImageRoot='../assets/travel-document-10-20-dec-2026/';
@@ -147,6 +161,7 @@
   const restaurantAnchors = [
     ['Esper Ito Odori','esper-ito-odori'],
     ['Sapporo Kaniya','sapporo-kaniya-honten'],
+    ['NANDA','nanda'],
     ['A bientot Furano','a-bientot-furano'],
     ['Yoichiya Otaru Canal Branch','yoichiya-uni-specialty'],
     ['Yakiniku Nikumasu','yakiniku-nikumasu'],
@@ -186,6 +201,14 @@
       }
     });
   });
+})();
+</script>
+<script>
+(() => {
+  const style=document.createElement('style');
+  style.textContent='.day-head .day-date{display:block!important;margin-top:3px!important;font-size:14px!important;white-space:nowrap}.day-head{align-items:flex-start!important}';
+  document.head.appendChild(style);
+  document.querySelectorAll('.day-head').forEach(head=>{const kicker=head.querySelector('.day-kicker'),date=head.querySelector('.day-date');if(kicker&&date&&date.parentElement!==kicker.parentElement)kicker.insertAdjacentElement('afterend',date)});
 })();
 </script>
 </body>

@@ -17,7 +17,8 @@
     .day-head{display:block;padding-bottom:13px}.day-date{margin-top:3px;color:var(--muted);font-size:14px}.day h2{margin-top:4px}
     .trip-photo-thumb{position:relative;display:block;width:min(100%,250px);margin:8px 0 4px;padding:0;overflow:hidden;border:1px solid var(--line);border-radius:9px;background:#f2eff8;cursor:zoom-in}.trip-photo-thumb .activity-photo{display:block;width:100%;height:150px;object-fit:cover}.trip-photo-thumb::after{content:"แตะรูปเพื่อดูภาพใหญ่";position:absolute;right:6px;bottom:6px;padding:3px 6px;border-radius:999px;color:#fff;background:rgba(47,39,61,.78);font-size:11px;line-height:1.3}.trip-photo-thumb:hover,.trip-photo-thumb:focus-visible{outline:2px solid #bdb5d5;outline-offset:2px}.activity .mapcode{display:block;overflow-wrap:anywhere}.trip-photo-viewer{width:min(94vw,1200px);max-width:none;max-height:94dvh;padding:16px;border:0;border-radius:14px;background:rgba(38,32,49,.97);color:#fff}.trip-photo-viewer::backdrop{background:rgba(38,32,49,.78)}.trip-photo-viewer img{display:block;width:auto;height:auto;max-width:100%;max-height:78dvh;margin:auto;object-fit:contain}.trip-photo-viewer button{display:block;margin:0 0 10px auto;padding:5px 12px;border:1px solid rgba(255,255,255,.35);border-radius:999px;color:#fff;background:rgba(255,255,255,.12);font:inherit;cursor:pointer}@media(max-width:650px){.trip-photo-thumb .activity-photo{height:125px}}
   </style>
-<style>.stop[id]{scroll-margin-top:140px}.stop:target .activity{outline:2px solid #b8a6ce;outline-offset:4px;border-radius:6px}.restaurant-link{color:var(--purple-dark);text-decoration:underline;text-decoration-color:#cbc3e3;text-underline-offset:4px}.restaurant-link:hover{color:var(--purple)}.day{scroll-margin-top:140px}</style></head>
+<style>.stop[id]{scroll-margin-top:140px}.stop:target .activity{outline:2px solid #b8a6ce;outline-offset:4px;border-radius:6px}.restaurant-link{color:var(--purple-dark);text-decoration:underline;text-decoration-color:#cbc3e3;text-underline-offset:4px}.restaurant-link:hover{color:var(--purple)}.day{scroll-margin-top:140px}</style><link rel="stylesheet" href="../assets/day-navigation.css">
+</head>
 <body>
   <div class="shell">
     <header class="topbar"><a class="brand" href="../index.html">JAPAN PLANNER <span>BY ANYA</span></a></header>
@@ -462,5 +463,6 @@
     };
     window.addEventListener('hashchange',revealTripAnchor);revealTripAnchor();
   </script>
+<script src="../assets/day-navigation.js"></script>
 </body>
 </html>

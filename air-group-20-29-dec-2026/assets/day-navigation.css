@@ -1,0 +1,8 @@
+/* Current day in the itinerary, travel and restaurant navigation. */
+.day-nav a[aria-current="true"],
+.quick a[aria-current="true"] {
+  background: #51466b;
+  border-color: #51466b;
+  color: #fff;
+  font-weight: 700;
+}

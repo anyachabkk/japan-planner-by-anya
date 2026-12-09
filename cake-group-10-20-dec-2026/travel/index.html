@@ -80,7 +80,7 @@
     detailedRoutes[10][2][3]='https://www.google.com/maps/dir/?api=1&origin=Tonkyu+Atre+Ueno&destination=Ameyoko+Market';
     detailedRoutes[1].splice(7,0,['18:00','ตัวเลือกมื้อเย็น · NANDA บุฟเฟต์ปู','ตัวเลือกแทน Sapporo Kaniya · Cyber City Building · B2F · 9,980 เยน / 90 นาที','https://www.google.com/maps/search/?api=1&query=NANDA+Seafood+Buffet+Sapporo']);
     detailedRoutes[1][8]=['20:00','Hotel Abest Sapporo','เดินทางกลับโรงแรม · พักผ่อนตามอัธยาศัย','https://maps.app.goo.gl/SydzSq1qrmpAJhgGA'];
-    detailedRoutes[11]=[['11:00','Hotel Amanek Shinjuku Kabukicho → Narita Airport','เดินทางไปสนามบินด้วยบริการคนขับรถ','']];
+    detailedRoutes[11]=[['11:00','Hotel Amanek Shinjuku Kabukicho → Narita Airport','เดินทางไปสนามบินด้วยรถรับส่ง','']];
     const routeImages={1:[[],[],['image11.png','image16.png'],['image19.png'],[],[],[],[]],4:[['image18.png','image15.png'],['image4.png','image6.png'],[],[],[]],6:[[],[],['image1.png'],[],[],[],[],[],[],[]],8:[['image10.png'],['image7.png'],['image14.png'],['image3.png','image13.png'],[]],9:[['image20.png'],[],[],[],['image9.png']],10:[['image5.png','image12.png'],['image8.png'],[],['image17.png']],11:[['image2.jpg']]};
     const routeImageRoot='../assets/travel-document-10-20-dec-2026/';
     routeImages[8]=[['image10.png'],['image7.png'],['image14.png'],['image3.png','image13.png'],[]];
@@ -212,5 +212,11 @@
 })();
 </script>
 <style>.day{scroll-margin-top:150px!important}</style>
+<script>
+(() => {
+  const route=document.querySelector('#day-11 .route');
+  if(route)route.id='route-hotel-amanek-to-narita';
+})();
+</script>
 </body>
 </html>

@@ -107,7 +107,7 @@
       [
         "13:30",
         "Furano Cheese Factory",
-        "หากต้องการทำเวิร์กช็อป ควรจองล่วงหน้าอย่างน้อย 4 วัน · Mapcode: 550 840 171*00"
+        "ชมส่วนผลิตและห้องบ่มชีสผ่านกระจก แวะชิมชีสและเลือกซื้อชีสกับขนมจากนมฟุราโน่เป็นของฝาก · หากต้องการทำเวิร์กช็อป ควรจองล่วงหน้าอย่างน้อย 4 วัน · Mapcode: 550 840 171*00"
       ],
       [
         "15:00",
@@ -276,9 +276,9 @@
       ],
       [
         "18:00",
-        "Dinner · Gyuzen Sapporo Station Street store",
-        "จองแล้ว · Customer’s choice · Mapcode: 9 522 230*51 (อาคาร Keiwa Kita 1-jo)",
-        "gyuzen-sapporo-station-street"
+        "Dinner · Gyuzen Sapporo Susukino Norbesa",
+        "จองแล้ว · Customer’s choice · ชั้น 6 อาคาร Norbesa · Mapcode: 9 492 406*71",
+        "gyuzen-susukino-norbesa"
       ]
     ]
   ],
@@ -461,7 +461,7 @@
     "src": "../restaurant/images/gyuzen-sapporo-station-street-1-2b06353f.webp",
     "width": 1200,
     "height": 865,
-    "alt": "Gyuzen Sapporo Station Street store · ภาพอาหารจากเอกสาร"
+    "alt": "Gyuzen · ภาพประกอบเมนูชาบู"
   },
   "8-4": {
     "src": "images/saikaku-tanukikoji.png",
@@ -526,6 +526,7 @@
 
     const revealTripAnchor=()=>{
       let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}
+  if(id==='restaurant-gyuzen-sapporo-station-street')id='restaurant-gyuzen-susukino-norbesa';
       if(id==='restaurant-kumagera')id='restaurant-a-bientot-furano';
       if(id==='restaurant-furanoya')id='restaurant-surya-furano';
       if(id==='restaurant-aji-jiman')id='restaurant-sendouan';

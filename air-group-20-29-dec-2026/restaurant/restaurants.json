@@ -263,40 +263,41 @@
       "tripAnchor": "restaurant-ohiso-nijo-market"
     },
     {
-      "name": "Gyuzen Sapporo Station Street store",
+      "name": "Gyuzen Sapporo Susukino Norbesa",
       "day": 7,
       "notes": [
-        "อยู่ที่ชั้น 11 ของตึก 桂和北1条ビル - Keiwa Kita 1-jo Building"
+        "ชั้น 6 อาคาร Norbesa · ย่าน Susukino",
+        "จองแล้ว · 4 ท่าน"
       ],
       "googleRating": "4.1",
-      "map": "https://maps.app.goo.gl/hYqKLfEUit3DZKQZ6",
-      "tabelogRating": "3.05",
-      "tabelog": "https://tabelog.com/hokkaido/A0101/A010102/1052760/",
+      "map": "https://www.google.com/maps/search/?api=1&query=%E7%89%9B%E7%A6%85+%E6%9C%AD%E5%B9%8C%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E3%83%8E%E3%83%AB%E3%83%99%E3%82%B5%E5%BA%97+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%973%E6%9D%A1%E8%A5%BF5-1-1+%E3%83%8E%E3%83%AB%E3%83%99%E3%82%B5+6F",
+      "tabelogRating": "3.08",
+      "tabelog": "https://tabelog.com/hokkaido/A0101/A010103/1064997/",
       "description": "ร้านชาบูและสุกี้ยากี้ญี่ปุ่น มีบุฟเฟต์ให้เลือกหลายระดับ ทั้งเนื้อวัว เนื้อหมู และคุโรเกะวากิวตามคอร์สที่เลือก",
-      "id": "gyuzen-sapporo-station-street",
+      "id": "gyuzen-susukino-norbesa",
       "meal": "เย็น",
-      "time": "17:00",
-      "menu": "บุฟเฟต์ชาบู · สุกี้ยากี้ · สุกิชาบู",
-      "hours": "17:00–23:30 · รับออร์เดอร์อาหารสุดท้าย 22:30 · ปิด 31 ธันวาคม–3 มกราคม",
-      "source": "https://gyuzen-ekimae.com/",
+      "time": "18:00",
+      "menu": "บุฟเฟต์ชาบู · สุกี้ยากี้",
+      "hours": "16:00–23:30 · รับออร์เดอร์อาหารสุดท้าย 22:30 · เครื่องดื่ม 23:00",
+      "source": "https://gyuzen-susukino.com/",
       "date": "2026-12-26",
-      "ratingNote": "คะแนนตามเอกสาร",
+      "ratingNote": "ตรวจสอบคะแนน 12 ธันวาคม 2569",
       "photos": [
         {
           "src": "images/gyuzen-sapporo-station-street-1-2b06353f.webp",
           "width": 1200,
           "height": 865,
-          "alt": "Gyuzen Sapporo Station Street store · ภาพอาหารจากเอกสาร"
+          "alt": "Gyuzen · ภาพประกอบเมนูชาบู"
         },
         {
-          "src": "images/gyuzen-sapporo-station-street-2-6c89f10b.webp",
-          "width": 820,
-          "height": 1030,
-          "alt": "Gyuzen Sapporo Station Street store · ภาพร้านจากเอกสาร"
+          "src": "images/gyuzen-susukino-norbesa-exterior.png",
+          "width": 792,
+          "height": 594,
+          "alt": "Gyuzen Sapporo Susukino Norbesa · ภาพหน้าร้าน"
         }
       ],
-      "tripStop": "7-4",
-      "tripAnchor": "restaurant-gyuzen-sapporo-station-street"
+      "tripStop": "7-5",
+      "tripAnchor": "restaurant-gyuzen-susukino-norbesa"
     },
     {
       "name": "Hyousetsu No Mon",
